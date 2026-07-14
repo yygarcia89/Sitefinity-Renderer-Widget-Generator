@@ -1,0 +1,8 @@
+File manifest
+- ViewComponents/{WidgetName}ViewComponent.cs -> {WidgetName}ViewComponent: Thin Sitefinity entry point.
+- Entities/{WidgetName}/{WidgetName}Entity.cs -> {WidgetName}Entity: Persisted Sitefinity editor properties.
+- Models/{WidgetName}/I{WidgetName}Model.cs -> I{WidgetName}Model: Contract for building the view model.
+- Models/{WidgetName}/{WidgetName}Model.cs -> {WidgetName}Model: Defaults, validation, content retrieval, and mapping.
+- Models/{WidgetName}/{WidgetName}ViewModel.cs -> {WidgetName}ViewModel: Data rendered by Razor.
+- Views/Shared/Components/{WidgetName}/Default.cshtml -> Razor view: Semantic markup only.
+- Program.cs or ServiceCollectionExtensions.cs -> Dependency injection registration.

@@ -1,0 +1,17 @@
+RendererProject/
+├── ViewComponents/
+│   └── WidgetNameViewComponent.cs
+├── Entities/
+│   └── WidgetName/
+│       └── WidgetNameEntity.cs
+├── Models/
+│   └── WidgetName/
+│       ├── IWidgetNameModel.cs
+│       ├── WidgetNameModel.cs
+│       ├── WidgetNameViewModel.cs
+│       └── WidgetNameItemViewModel.cs        # Optional, when rendering a list/cards/items.
+└── Views/
+    └── Shared/
+        └── Components/
+            └── WidgetName/
+                └── Default.cshtml
